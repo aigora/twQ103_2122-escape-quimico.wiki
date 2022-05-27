@@ -10,7 +10,7 @@ Una vez seleccionado el número de jugadores, el programa nos pregunta a que niv
 Nos ofrece 3 niveles distintos de dificultad, nivel mortal, nivel héroe y nivel dios. 
 Dependiendo del nivel seleccionado va sumando una mayor o menor cantidad de puntos y muestra una modalidad de juego diferente. 
 
-_**3. JUBILIDAD**_
+_**3. JUGABILIDAD**_
 
 El Scape Room consiste en responder una serie de preguntas que están almacenadas en un fichero llamado "desafíos.txt". Son unas 20 preguntas con 4 opciones diferentes.
 Dependiendo de la dificultad seleccionada tenemos una modalidad de juego diferente. 
