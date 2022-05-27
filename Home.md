@@ -12,7 +12,8 @@ Dependiendo del nivel seleccionado va sumando una mayor o menor cantidad de punt
 
 _**3. JUGABILIDAD**_
 
-El Scape Room consiste en responder una serie de preguntas que están almacenadas en un fichero llamado "desafíos.txt". Son unas 20 preguntas con 4 opciones diferentes.
+El Scape Room consiste en responder una serie de preguntas que están almacenadas en un fichero llamado "desafíos.txt". 
+Son unas 20 preguntas con 4 opciones diferentes.
 Dependiendo de la dificultad seleccionada tenemos una modalidad de juego diferente. 
 En el nivel dios, por ejemplo, una vez que seleccionas una respuesta incorrecta, ya has perdido el juego. En ese caso se muestra un mensaje por pantalla.
 
