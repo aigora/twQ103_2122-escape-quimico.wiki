@@ -1,5 +1,6 @@
 _**1. DIAGRAMA DE FLUJO**_
 
+![1](C:\Users\Lord_Dementus\Desktop\trabajo_escap)
 ![] (https://github.com/aigora/twQ103_2122-escape-quimico/blob/master/Images/diagramadeflujo.pdf)
 
 _**2. MENÚ**_
@@ -18,3 +19,7 @@ Dependiendo de la dificultad seleccionada tenemos una modalidad de juego diferen
 En el nivel dios, por ejemplo, una vez que seleccionas una respuesta incorrecta, ya has perdido el juego. En ese caso se muestra un mensaje por pantalla.
 
 En el caso contrario, se muestra un mensaje de felicitación y se abre un fichero (dependiendo del nivel que hayas seleccionado) con las recompensas que puedes obtener en función de los puntos ganados.
+![2](C:\Users\Lord_Dementus\Desktop\trabajo_escap)
+![3](C:\Users\Lord_Dementus\Desktop\trabajo_escap)
+![4](C:\Users\Lord_Dementus\Desktop\trabajo_escap)
+![5](C:\Users\Lord_Dementus\Desktop\trabajo_escap)
