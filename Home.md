@@ -1,5 +1,6 @@
 _**1. DIAGRAMA DE FLUJO**_
 
+![] (https://github.com/aigora/twQ103_2122-escape-quimico/blob/master/Images/diagramadeflujo.pdf)
 
 _**2. MENÚ**_
 Al ejecutar el programa, nos encontramos con un mensaje de bienvenida y nos preguntan por el número de jugadores, el máximo de jugadores son 4, como en la mayoría de videojuegos, aunque la experiencia es igual aunque juegues tu solo. 
