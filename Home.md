@@ -1,6 +1,6 @@
 _**1. DIAGRAMA DE FLUJO**_
 
-https://github.com/aigora/twQ103_2122-escape-quimico/blob/master/imagenes/diagramadeflujo.pdf
+![](https://github.com/aigora/twQ103_2122-escape-quimico/blob/master/imagenes/6.png)
 
 _**2. MENÚ**_
 
